@@ -486,3 +486,6 @@ section{ padding: clamp(64px, 8vw, 120px) 0; position: relative; }
       #6d2077; }
   .page-hero::before{ width:clamp(150px,40vw,220px); height:70%; opacity:.9; }
 }
+
+/* DBA / legal disclosure footnote */
+.footer-dba{ text-align:center; font-size:12px; line-height:1.5; color:rgba(255,255,255,.5); margin:18px auto 0; max-width:760px; letter-spacing:.02em; }
