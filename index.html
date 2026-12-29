@@ -372,12 +372,12 @@
       <form class="quote-form" action="https://flmanplumbingsms.aubrey.workers.dev" method="POST" id="quoteForm">
         <input type="hidden" name="_subject" value="🚰 New Quote Request — Prolific Plumbing (Website)">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-        <input type="text" name="referral_code" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off">
+        <input type="text" name="referral_code" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Referral code (leave blank)">
         <div class="form-grid">
-          <div class="field"><label>Full Name</label><input name="fullName" type="text" required></div>
-          <div class="field"><label>Phone</label><input name="phone" type="tel" required></div>
-          <div class="field full"><label>Email</label><input name="email" type="email" required></div>
-          <div class="field full"><label>How can we help?</label><textarea name="message" required placeholder="Tell us what's going on…"></textarea></div>
+          <div class="field"><label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required></div>
+          <div class="field full"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field full"><label for="message">How can we help?</label><textarea id="message" name="message" required placeholder="Tell us what's going on…"></textarea></div>
         </div>
         <div class="g-recaptcha" data-sitekey="6LdKYnMsAAAAAMok-CpiokEcsaxMlsRGhlHqCThc" style="margin:14px 0"></div>
         <button class="btn" type="submit" style="width:100%">Request My Quote</button>
